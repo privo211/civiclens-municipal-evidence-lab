@@ -59,3 +59,7 @@ On a compatible x86-64 Linux system, install `requirements-semantic.txt` into a 
 ## What this release intentionally leaves out
 
 No live County corpus, crawler, live municipal answers, hosting, production identity, or formal accessibility certification. The demo uses SQLite and local arrays rather than PostgreSQL/pgvector, and has no cross-encoder, hosted model, agent tool execution, PDF importer or MCP endpoint. See the [design and review notes](docs/design.md) for threat boundaries and a short interview/demo walkthrough.
+
+## Vercel deployment
+
+Import this repository into a Vercel Hobby project from its root, select **Other** as the framework if prompted, and use **main** as the production branch. The checked-in configuration serves `web/` and the two Python functions under `api/`. No secrets, paid integrations, or external runtime dependencies are required. The hosted configuration uses only the public synthetic manifest, not the offline staff/admin simulation or local embedding model. Its dashboard is a copy of the recorded offline evaluation.
