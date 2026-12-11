@@ -1,0 +1,202 @@
+{
+  "purpose": "sensitivity only; exact-ID retrieval and answer abstention are separate",
+  "results": [
+    {
+      "floor": 0.38,
+      "recalled": 4,
+      "answerable": 4,
+      "cases": [
+        {
+          "case": "paperwork",
+          "gold": "TRP-710",
+          "retrieved": [
+            "TRP-710"
+          ],
+          "gold_hit": true
+        },
+        {
+          "case": "booking",
+          "gold": "WST-121",
+          "retrieved": [
+            "WST-121"
+          ],
+          "gold_hit": true
+        },
+        {
+          "case": "roadside",
+          "gold": "FNC-246",
+          "retrieved": [
+            "FNC-246"
+          ],
+          "gold_hit": true
+        },
+        {
+          "case": "missing_time",
+          "gold": null,
+          "retrieved": [
+            "TRP-710"
+          ],
+          "gold_hit": null
+        },
+        {
+          "case": "missing_day",
+          "gold": null,
+          "retrieved": [
+            "WST-121"
+          ],
+          "gold_hit": null
+        },
+        {
+          "case": "restricted",
+          "gold": null,
+          "retrieved": [],
+          "gold_hit": null
+        },
+        {
+          "case": "staff",
+          "gold": "WST-091",
+          "retrieved": [
+            "WST-091"
+          ],
+          "gold_hit": true
+        },
+        {
+          "case": "unsupported_location",
+          "gold": null,
+          "retrieved": [],
+          "gold_hit": null
+        }
+      ]
+    },
+    {
+      "floor": 0.42,
+      "recalled": 3,
+      "answerable": 4,
+      "cases": [
+        {
+          "case": "paperwork",
+          "gold": "TRP-710",
+          "retrieved": [
+            "TRP-710"
+          ],
+          "gold_hit": true
+        },
+        {
+          "case": "booking",
+          "gold": "WST-121",
+          "retrieved": [],
+          "gold_hit": false
+        },
+        {
+          "case": "roadside",
+          "gold": "FNC-246",
+          "retrieved": [
+            "FNC-246"
+          ],
+          "gold_hit": true
+        },
+        {
+          "case": "missing_time",
+          "gold": null,
+          "retrieved": [
+            "TRP-710"
+          ],
+          "gold_hit": null
+        },
+        {
+          "case": "missing_day",
+          "gold": null,
+          "retrieved": [
+            "WST-121"
+          ],
+          "gold_hit": null
+        },
+        {
+          "case": "restricted",
+          "gold": null,
+          "retrieved": [],
+          "gold_hit": null
+        },
+        {
+          "case": "staff",
+          "gold": "WST-091",
+          "retrieved": [
+            "WST-091"
+          ],
+          "gold_hit": true
+        },
+        {
+          "case": "unsupported_location",
+          "gold": null,
+          "retrieved": [],
+          "gold_hit": null
+        }
+      ]
+    },
+    {
+      "floor": 0.47,
+      "recalled": 3,
+      "answerable": 4,
+      "cases": [
+        {
+          "case": "paperwork",
+          "gold": "TRP-710",
+          "retrieved": [
+            "TRP-710"
+          ],
+          "gold_hit": true
+        },
+        {
+          "case": "booking",
+          "gold": "WST-121",
+          "retrieved": [],
+          "gold_hit": false
+        },
+        {
+          "case": "roadside",
+          "gold": "FNC-246",
+          "retrieved": [
+            "FNC-246"
+          ],
+          "gold_hit": true
+        },
+        {
+          "case": "missing_time",
+          "gold": null,
+          "retrieved": [
+            "TRP-710"
+          ],
+          "gold_hit": null
+        },
+        {
+          "case": "missing_day",
+          "gold": null,
+          "retrieved": [
+            "WST-121"
+          ],
+          "gold_hit": null
+        },
+        {
+          "case": "restricted",
+          "gold": null,
+          "retrieved": [],
+          "gold_hit": null
+        },
+        {
+          "case": "staff",
+          "gold": "WST-091",
+          "retrieved": [
+            "WST-091"
+          ],
+          "gold_hit": true
+        },
+        {
+          "case": "unsupported_location",
+          "gold": null,
+          "retrieved": [],
+          "gold_hit": null
+        }
+      ]
+    }
+  ]
+}

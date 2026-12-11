@@ -1,0 +1,2 @@
+documents|Provide the site address and signed ownership authorization when requesting archived building drawings.
+process|Submit the building records request to the example records desk.

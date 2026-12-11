@@ -1,0 +1,2 @@
+booking|Book a framing inspection in the example inspection portal using the permit reference.
+process|Keep framing visible for the example inspection.

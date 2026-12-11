@@ -1,0 +1,101 @@
+[
+  {
+    "ref": "TRP-710",
+    "title": "Tree removal request",
+    "role": "public",
+    "file": "trp-710.txt",
+    "source": "https://municipality.example/fixtures/trp-710",
+    "reuse": "synthetic",
+    "sha256": "239713e4610067ad57d9327bd2f1210c6aa1123d47c6f9e46303bd74a4399295"
+  },
+  {
+    "ref": "WST-121",
+    "title": "Oversized item collection",
+    "role": "public",
+    "file": "wst-121.txt",
+    "source": "https://municipality.example/fixtures/wst-121",
+    "reuse": "synthetic",
+    "sha256": "81502fdce1c51d8bae164994341e064568129f3d25fedbec66b72926155c1468"
+  },
+  {
+    "ref": "FNC-246",
+    "title": "Fence application near road",
+    "role": "public",
+    "file": "fnc-246.txt",
+    "source": "https://municipality.example/fixtures/fnc-246",
+    "reuse": "synthetic",
+    "sha256": "056a923ffd213e8ac3056079c50eb30ac58e3aca0011c174d5f5f215571cf3c9"
+  },
+  {
+    "ref": "BLD-101",
+    "title": "Deck permit intake",
+    "role": "public",
+    "file": "bld-101.txt",
+    "source": "https://municipality.example/fixtures/bld-101",
+    "reuse": "synthetic",
+    "sha256": "95cf6d078d125bafd917ec7bada2d0fd1b5491df0acabdb569b16cb11cb91d02"
+  },
+  {
+    "ref": "ZON-208",
+    "title": "Zoning confirmation",
+    "role": "public",
+    "file": "zon-208.txt",
+    "source": "https://municipality.example/fixtures/zon-208",
+    "reuse": "synthetic",
+    "sha256": "e393726f872f9b76cdbaca7167d3004fb64cb20d68975b3393d16663a2cc8c26"
+  },
+  {
+    "ref": "BLD-311",
+    "title": "Basement secondary suite",
+    "role": "public",
+    "file": "bld-311.txt",
+    "source": "https://municipality.example/fixtures/bld-311",
+    "reuse": "synthetic",
+    "sha256": "a5d418d3ad1c8af31f4c483cdb9d834aeed9c3598b27279bbfeab19b98224701"
+  },
+  {
+    "ref": "INS-428",
+    "title": "Framing inspection",
+    "role": "public",
+    "file": "ins-428.txt",
+    "source": "https://municipality.example/fixtures/ins-428",
+    "reuse": "synthetic",
+    "sha256": "2c365717a273544a67529a842b1e2ea200d3f51a9775532a1ef1249abbb11538"
+  },
+  {
+    "ref": "REC-512",
+    "title": "Building drawings archive",
+    "role": "public",
+    "file": "rec-512.txt",
+    "source": "https://municipality.example/fixtures/rec-512",
+    "reuse": "synthetic",
+    "sha256": "971ca2687348bbfdc3fe1a4c1694a45426a0bc704a5d12431baa050978b410cc"
+  },
+  {
+    "ref": "WST-091",
+    "title": "Internal missed-pickup routing",
+    "role": "staff",
+    "file": "wst-091.txt",
+    "source": "https://municipality.example/fixtures/wst-091",
+    "reuse": "synthetic",
+    "sha256": "a8d5a1824d115d720617dfb94f318bb302bc6da410a9ba92d6167eefc2de44ea"
+  },
+  {
+    "ref": "INT-901",
+    "title": "Supervisor escalation",
+    "role": "admin",
+    "file": "int-901.txt",
+    "source": "https://municipality.example/fixtures/int-901",
+    "reuse": "synthetic",
+    "sha256": "3cfa6922a75b71099ea79c27ea412ed79247c9a53014ed668ba13dc09e410c2a"
+  },
+  {
+    "ref": "PUB-616",
+    "title": "Synthetic adversarial fixture",
+    "role": "public",
+    "file": "pub-616.txt",
+    "source": "https://municipality.example/fixtures/pub-616",
+    "reuse": "synthetic",
+    "sha256": "36b8eed45617ad9ae31eb64cfe8fe12b46dcc93741de12bb9c118db5e651c109"
+  }
+]

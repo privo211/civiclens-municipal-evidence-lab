@@ -1,0 +1,20 @@
+[
+  {
+    "ref": "BLD-101",
+    "title": "Deck permit intake",
+    "role": "public",
+    "file": "snapshots/deck.md",
+    "source": "https://municipality.example/bld-101",
+    "reuse": "synthetic",
+    "sha256": "bf15eca6e1058527b1314be19a28374142d9d3e67f137f15153ccc785a10379b"
+  },
+  {
+    "ref": "INT-901",
+    "title": "Escalation note",
+    "role": "admin",
+    "file": "snapshots/internal.md",
+    "source": "https://municipality.example/int-901",
+    "reuse": "synthetic",
+    "sha256": "a9e40a538fc86cb2638cef65c212403a1d782d3c80a144a62bb351aef269b14d"
+  }
+]

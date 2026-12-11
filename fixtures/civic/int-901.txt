@@ -1,0 +1,1 @@
+routing|Administrators assign the synthetic escalation to the Building Supervisor queue. Demo marker: FIXTURE-ADMIN-862.

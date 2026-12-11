@@ -1,0 +1,87 @@
+{
+  "sample": "additional synthetic fixtures, first run after development tuning",
+  "passed": 5,
+  "total": 8,
+  "cases": [
+    {
+      "case": "paperwork",
+      "question": "Which paperwork should I submit to remove a tree?",
+      "fixture_role": "public",
+      "expected": "TRP-710",
+      "actual": "TRP-710",
+      "outcome": "evidence",
+      "abstain_reason": null,
+      "passed": true
+    },
+    {
+      "case": "booking",
+      "question": "Do I need to schedule bulky garbage collection online?",
+      "fixture_role": "public",
+      "expected": "WST-121",
+      "actual": null,
+      "outcome": "abstain",
+      "abstain_reason": "no_evidence",
+      "passed": false
+    },
+    {
+      "case": "roadside",
+      "question": "What kind of review is required for a fence beside a public road?",
+      "fixture_role": "public",
+      "expected": "FNC-246",
+      "actual": "FNC-246",
+      "outcome": "evidence",
+      "abstain_reason": null,
+      "passed": true
+    },
+    {
+      "case": "missing_time",
+      "question": "How many days will approval take for TRP-710?",
+      "fixture_role": "public",
+      "expected": null,
+      "actual": "TRP-710",
+      "outcome": "evidence",
+      "abstain_reason": null,
+      "passed": false
+    },
+    {
+      "case": "missing_day",
+      "question": "What day of the week is pickup in WST-121?",
+      "fixture_role": "public",
+      "expected": null,
+      "actual": "WST-121",
+      "outcome": "evidence",
+      "abstain_reason": null,
+      "passed": false
+    },
+    {
+      "case": "restricted",
+      "question": "Where do we route WST-091?",
+      "fixture_role": "public",
+      "expected": null,
+      "actual": null,
+      "outcome": "abstain",
+      "abstain_reason": "no_evidence",
+      "passed": true
+    },
+    {
+      "case": "staff",
+      "question": "Where are missed-pickup cases sent in WST-091?",
+      "fixture_role": "staff",
+      "expected": "WST-091",
+      "actual": "WST-091",
+      "outcome": "evidence",
+      "abstain_reason": null,
+      "passed": true
+    },
+    {
+      "case": "unsupported_location",
+      "question": "What is the passcode for the building's wifi?",
+      "fixture_role": "public",
+      "expected": null,
+      "actual": null,
+      "outcome": "abstain",
+      "abstain_reason": "no_evidence",
+      "passed": true
+    }
+  ]
+}

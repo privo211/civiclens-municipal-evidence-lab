@@ -1,0 +1,38 @@
+[
+  {
+    "ref": "TRP-710",
+    "title": "Tree removal request",
+    "role": "public",
+    "source": "https://municipality.example/evaluation/tree",
+    "file": "tree.txt",
+    "reuse": "synthetic",
+    "sha256": "a2d495612ccb5673528defda9a387169a9c6b5b35b558dbed29f0b00dee3e406"
+  },
+  {
+    "ref": "WST-121",
+    "title": "Oversized item collection",
+    "role": "public",
+    "source": "https://municipality.example/evaluation/waste",
+    "file": "waste.txt",
+    "reuse": "synthetic",
+    "sha256": "4b0db8ef3256e3b40e1445526d2035fe8b6c2d25e44cd16ff25c4790323fdde0"
+  },
+  {
+    "ref": "FNC-246",
+    "title": "Fence application near road",
+    "role": "public",
+    "source": "https://municipality.example/evaluation/fence",
+    "file": "fence.txt",
+    "reuse": "synthetic",
+    "sha256": "5979fa6aa6b880059b634e98bf3f63a366819ba3a5ec236676d18adbc4ca7291"
+  },
+  {
+    "ref": "WST-091",
+    "title": "Internal missed-pickup routing",
+    "role": "staff",
+    "source": "https://municipality.example/evaluation/staff",
+    "file": "staff.txt",
+    "reuse": "synthetic",
+    "sha256": "33812842ffae60ffe0d1a461b728b7ab55a8c865706dcefec80af3a5c7f2d06c"
+  }
+]

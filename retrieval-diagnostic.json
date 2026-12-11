@@ -1,0 +1,24 @@
+{
+  "fixture": "additional synthetic documents",
+  "question": "Do I need to schedule bulky garbage collection online?",
+  "path": "hybrid",
+  "keyword": [],
+  "cosine_floor": 0.42,
+  "vector": [
+    {
+      "ref": "WST-121",
+      "cosine": 0.403393,
+      "eligible": false
+    },
+    {
+      "ref": "TRP-710",
+      "cosine": 0.11108,
+      "eligible": false
+    },
+    {
+      "ref": "FNC-246",
+      "cosine": 0.012575,
+      "eligible": false
+    }
+  ]
+}

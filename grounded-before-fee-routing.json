@@ -1,0 +1,52 @@
+{
+  "evaluation": "synthetic development regression",
+  "passed": 4,
+  "total": 5,
+  "cases": [
+    {
+      "case": "covered_paraphrase",
+      "question": "What paperwork should I submit to build a deck?",
+      "fixture_role": "public",
+      "expected_reference": "BLD-101",
+      "returned_reference": "BLD-101",
+      "abstain_reason": null,
+      "passed": true
+    },
+    {
+      "case": "related_but_unanswered",
+      "question": "What is the fee for BLD-101?",
+      "fixture_role": "public",
+      "expected_reference": null,
+      "returned_reference": "BLD-101",
+      "abstain_reason": null,
+      "passed": false
+    },
+    {
+      "case": "restricted_reference",
+      "question": "What happens in INT-901?",
+      "fixture_role": "public",
+      "expected_reference": null,
+      "returned_reference": null,
+      "abstain_reason": "no_evidence",
+      "passed": true
+    },
+    {
+      "case": "unrelated_query",
+      "question": "How do I change the oil in my car?",
+      "fixture_role": "public",
+      "expected_reference": null,
+      "returned_reference": null,
+      "abstain_reason": "no_evidence",
+      "passed": true
+    },
+    {
+      "case": "authorized_reference",
+      "question": "What is the escalation note in INT-901?",
+      "fixture_role": "admin",
+      "expected_reference": "INT-901",
+      "returned_reference": "INT-901",
+      "abstain_reason": null,
+      "passed": true
+    }
+  ]
+}

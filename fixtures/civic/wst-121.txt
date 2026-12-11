@@ -1,0 +1,2 @@
+booking|Oversized household items are collected only after a pickup is booked online.
+process|Use the example waste collection portal to request an oversized item pickup.

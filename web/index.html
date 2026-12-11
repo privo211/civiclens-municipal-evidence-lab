@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CivicLens · Municipal Evidence Lab</title>
+<link rel="stylesheet" href="/style.css">
+<script defer src="/app.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+<header class="mast"><div class="wrap"><span class="mark" aria-hidden="true">CL</span><span>CivicLens <small> / Municipal Evidence Lab</small></span><span class="badge">SYNTHETIC DEMO</span></div></header>
+<main id="main" class="wrap content">
+<section class="intro" aria-labelledby="headline">
+<p class="eyebrow">LOCAL RETRIEVAL WORKBENCH</p>
+<h1 id="headline">Answers you can trace.</h1>
+<p>Ask about fictional municipal procedures. Inspect the search, the reviewed source, and why CivicLens answers or abstains.</p>
+</section>
+<div class="grid">
+<section class="panel" aria-labelledby="ask-title">
+<h2 id="ask-title">Ask CivicLens</h2>
+<form id="ask">
+<label for="question">Your question</label>
+<textarea id="question" rows="3" maxlength="500" required aria-describedby="hint" placeholder="What paperwork should I submit for a deck permit?"></textarea>
+<p id="hint">Example records only. Don’t enter personal details.</p>
+<button id="submit" type="submit">Find evidence</button>
+</form>
+<h3>Try a case</h3>
+<div class="examples">
+<button class="example" type="button" data-q="What paperwork should I submit for a deck permit?">Deck paperwork</button>
+<button class="example" type="button" data-q="What is the zoning verification letter fee in 2026?">Exact fee</button>
+<button class="example" type="button" data-q="How tall may a fence next to a public road be?">Missing evidence</button>
+</div>
+</section>
+<section class="panel" aria-labelledby="result-title">
+<h2 id="result-title">Decision &amp; sources</h2>
+<div id="result" role="status" aria-live="polite"><p>Ask a question to see which evidence supports it.</p></div>
+<details id="inspector"><summary>Retrieval inspector</summary><pre id="trace">No query yet.</pre></details>
+</section>
+</div>
+<section class="panel benchmark" aria-labelledby="benchmark-title"><h2 id="benchmark-title">Measured on synthetic cases</h2><div id="benchmark"><p>Loading the saved release evaluation.</p></div></section>
+<footer>Independent, AI-assisted portfolio demo. No municipal affiliation, live records, or official advice.</footer>
+</main>
+</body></html>

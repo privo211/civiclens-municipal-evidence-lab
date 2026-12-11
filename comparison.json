@@ -1,0 +1,672 @@
+{
+  "model_revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+  "onnx_sha256": "b941bf19f1f1283680f449fa6a7336bb5600bdcd5f84d10ddc5cd72218a0fd21",
+  "metrics": [
+    {
+      "scope": "synthetic development fixtures; no held-out evaluation",
+      "mode": "keyword",
+      "cases": 16,
+      "k": 3,
+      "mean_recall": 0.75,
+      "mrr": 0.75,
+      "ndcg": 0.75,
+      "abstained_when_no_relevant": 4,
+      "no_relevant_cases": 4,
+      "incorrect_abstentions": 3,
+      "median_query_ms": 0.0323,
+      "details": [
+        {
+          "question": "What is needed for deck drawings?",
+          "role": "public",
+          "expected": [
+            "BLD-101"
+          ],
+          "retrieved": [],
+          "recall": 0.0,
+          "reciprocal_rank": 0.0,
+          "ndcg": 0.0,
+          "abstained": true
+        },
+        {
+          "question": "site plan drawings",
+          "role": "public",
+          "expected": [
+            "BLD-101"
+          ],
+          "retrieved": [
+            "BLD-101"
+          ],
+          "recall": 1.0,
+          "reciprocal_rank": 1.0,
+          "ndcg": 1.0,
+          "abstained": false
+        },
+        {
+          "question": "how much for a deck permit",
+          "role": "public",
+          "expected": [
+            "FEE-303"
+          ],
+          "retrieved": [],
+          "recall": 0.0,
+          "reciprocal_rank": 0.0,
+          "ndcg": 0.0,
+          "abstained": true
+        },
+        {
+          "question": "FEE-303",
+          "role": "public",
+          "expected": [
+            "FEE-303"
+          ],
+          "retrieved": [
+            "FEE-303"
+          ],
+          "recall": 1.0,
+          "reciprocal_rank": 1.0,
+          "ndcg": 1.0,
+          "abstained": false
+        },
+        {
+          "question": "fee 120",
+          "role": "public",
+          "expected": [
+            "FEE-303"
+          ],
+          "retrieved": [
+            "FEE-303"
+          ],
+          "recall": 1.0,
+          "reciprocal_rank": 1.0,
+          "ndcg": 1.0,
+          "abstained": false
+        },
+        {
+          "question": "setback review",
+          "role": "public",
+          "expected": [
+            "ZON-208"
+          ],
+          "retrieved": [
+            "ZON-208"
+          ],
+          "recall": 1.0,
+          "reciprocal_rank": 1.0,
+          "ndcg": 1.0,
+          "abstained": false
+        },
+        {
+          "question": "Can I check distance from the lot line?",
+          "role": "public",
+          "expected": [
+            "ZON-208"
+          ],
+          "retrieved": [],
+          "recall": 0.0,
+          "reciprocal_rank": 0.0,
+          "ndcg": 0.0,
+          "abstained": true
+        },
+        {
+          "question": "BLD-101 ZON-208",
+          "role": "public",
+          "expected": [
+            "BLD-101",
+            "ZON-208"
+          ],
+          "retrieved": [
+            "BLD-101",
+            "ZON-208"
+          ],
+          "recall": 1.0,
+          "reciprocal_rank": 1.0,
+          "ndcg": 1.0,
+          "abstained": false
+        },
+        {
+          "question": "deck",
+          "role": "public",
+          "expected": [
+            "BLD-101",
+            "FEE-303"
+          ],
+          "retrieved": [
+            "FEE-303",
+            "BLD-101"
+          ],
+          "recall": 1.0,
+          "reciprocal_rank": 1.0,
+          "ndcg": 1.0,
+          "abstained": false
+        },
+        {
+          "question": "INT-901",
+          "role": "public",
+          "expected": [],
+          "retrieved": [],
+          "recall": null,
+          "reciprocal_rank": null,
+          "ndcg": null,
+          "abstained": true
+        },
+        {
+          "question": "INT-901 FEE-303",
+          "role": "staff",
+          "expected": [
+            "FEE-303"
+          ],
+          "retrieved": [
+            "FEE-303"
+          ],
+          "recall": 1.0,
+          "reciprocal_rank": 1.0,
+          "ndcg": 1.0,
+          "abstained": false
+        },
+        {
+          "question": "INT-901",
+          "role": "admin",
+          "expected": [
+            "INT-901"
+          ],
+          "retrieved": [
+            "INT-901"
+          ],
+          "recall": 1.0,
+          "reciprocal_rank": 1.0,
+          "ndcg": 1.0,
+          "abstained": false
+        },
+        {
+          "question": "staff routing",
+          "role": "public",
+          "expected": [],
+          "retrieved": [],
+          "recall": null,
+          "reciprocal_rank": null,
+          "ndcg": null,
+          "abstained": true
+        },
+        {
+          "question": "deck routing",
+          "role": "staff",
+          "expected": [
+            "INT-404"
+          ],
+          "retrieved": [
+            "INT-404"
+          ],
+          "recall": 1.0,
+          "reciprocal_rank": 1.0,
+          "ndcg": 1.0,
+          "abstained": false
+        },
+        {
+          "question": "meteorite liability",
+          "role": "public",
+          "expected": [],
+          "retrieved": [],
+          "recall": null,
+          "reciprocal_rank": null,
+          "ndcg": null,
+          "abstained": true
+        },
+        {
+          "question": "what is the cancellation refund",
+          "role": "public",
+          "expected": [],
+          "retrieved": [],
+          "recall": null,
+          "reciprocal_rank": null,
+          "ndcg": null,
+          "abstained": true
+        }
+      ]
+    },
+    {
+      "scope": "synthetic development fixtures; no held-out evaluation",
+      "mode": "vector",
+      "cases": 16,
+      "k": 3,
+      "mean_recall": 0.6666666666666666,
+      "mrr": 0.6666666666666666,
+      "ndcg": 0.6666666666666666,
+      "abstained_when_no_relevant": 4,
+      "no_relevant_cases": 4,
+      "incorrect_abstentions": 4,
+      "median_query_ms": 1.9448,
+      "details": [
+        {
+          "question": "What is needed for deck drawings?",
+          "role": "public",
+          "expected": [
+            "BLD-101"
+          ],
+          "retrieved": [
+            "BLD-101"
+          ],
+          "recall": 1.0,
+          "reciprocal_rank": 1.0,
+          "ndcg": 1.0,
+          "abstained": false
+        },
+        {
+          "question": "site plan drawings",
+          "role": "public",
+          "expected": [
+            "BLD-101"
+          ],
+          "retrieved": [],
+          "recall": 0.0,
+          "reciprocal_rank": 0.0,
+          "ndcg": 0.0,
+          "abstained": true
+        },
+        {
+          "question": "how much for a deck permit",
+          "role": "public",
+          "expected": [
+            "FEE-303"
+          ],
+          "retrieved": [
+            "FEE-303",
+            "BLD-101"
+          ],
+          "recall": 1.0,
+          "reciprocal_rank": 1.0,
+          "ndcg": 1.0,
+          "abstained": false
+        },
+        {
+          "question": "FEE-303",
+          "role": "public",
+          "expected": [
+            "FEE-303"
+          ],
+          "retrieved": [
+            "FEE-303"
+          ],
+          "recall": 1.0,
+          "reciprocal_rank": 1.0,
+          "ndcg": 1.0,
+          "abstained": false
+        },
+        {
+          "question": "fee 120",
+          "role": "public",
+          "expected": [
+            "FEE-303"
+          ],
+          "retrieved": [
+            "FEE-303"
+          ],
+          "recall": 1.0,
+          "reciprocal_rank": 1.0,
+          "ndcg": 1.0,
+          "abstained": false
+        },
+        {
+          "question": "setback review",
+          "role": "public",
+          "expected": [
+            "ZON-208"
+          ],
+          "retrieved": [],
+          "recall": 0.0,
+          "reciprocal_rank": 0.0,
+          "ndcg": 0.0,
+          "abstained": true
+        },
+        {
+          "question": "Can I check distance from the lot line?",
+          "role": "public",
+          "expected": [
+            "ZON-208"
+          ],
+          "retrieved": [],
+          "recall": 0.0,
+          "reciprocal_rank": 0.0,
+          "ndcg": 0.0,
+          "abstained": true
+        },
+        {
+          "question": "BLD-101 ZON-208",
+          "role": "public",
+          "expected": [
+            "BLD-101",
+            "ZON-208"
+          ],
+          "retrieved": [
+            "BLD-101",
+            "ZON-208"
+          ],
+          "recall": 1.0,
+          "reciprocal_rank": 1.0,
+          "ndcg": 1.0,
+          "abstained": false
+        },
+        {
+          "question": "deck",
+          "role": "public",
+          "expected": [
+            "BLD-101",
+            "FEE-303"
+          ],
+          "retrieved": [],
+          "recall": 0.0,
+          "reciprocal_rank": 0.0,
+          "ndcg": 0.0,
+          "abstained": true
+        },
+        {
+          "question": "INT-901",
+          "role": "public",
+          "expected": [],
+          "retrieved": [],
+          "recall": null,
+          "reciprocal_rank": null,
+          "ndcg": null,
+          "abstained": true
+        },
+        {
+          "question": "INT-901 FEE-303",
+          "role": "staff",
+          "expected": [
+            "FEE-303"
+          ],
+          "retrieved": [
+            "FEE-303"
+          ],
+          "recall": 1.0,
+          "reciprocal_rank": 1.0,
+          "ndcg": 1.0,
+          "abstained": false
+        },
+        {
+          "question": "INT-901",
+          "role": "admin",
+          "expected": [
+            "INT-901"
+          ],
+          "retrieved": [
+            "INT-901"
+          ],
+          "recall": 1.0,
+          "reciprocal_rank": 1.0,
+          "ndcg": 1.0,
+          "abstained": false
+        },
+        {
+          "question": "staff routing",
+          "role": "public",
+          "expected": [],
+          "retrieved": [],
+          "recall": null,
+          "reciprocal_rank": null,
+          "ndcg": null,
+          "abstained": true
+        },
+        {
+          "question": "deck routing",
+          "role": "staff",
+          "expected": [
+            "INT-404"
+          ],
+          "retrieved": [
+            "INT-404"
+          ],
+          "recall": 1.0,
+          "reciprocal_rank": 1.0,
+          "ndcg": 1.0,
+          "abstained": false
+        },
+        {
+          "question": "meteorite liability",
+          "role": "public",
+          "expected": [],
+          "retrieved": [],
+          "recall": null,
+          "reciprocal_rank": null,
+          "ndcg": null,
+          "abstained": true
+        },
+        {
+          "question": "what is the cancellation refund",
+          "role": "public",
+          "expected": [],
+          "retrieved": [],
+          "recall": null,
+          "reciprocal_rank": null,
+          "ndcg": null,
+          "abstained": true
+        }
+      ]
+    },
+    {
+      "scope": "synthetic development fixtures; no held-out evaluation",
+      "mode": "hybrid",
+      "cases": 16,
+      "k": 3,
+      "mean_recall": 0.9166666666666666,
+      "mrr": 0.9166666666666666,
+      "ndcg": 0.9166666666666666,
+      "abstained_when_no_relevant": 4,
+      "no_relevant_cases": 4,
+      "incorrect_abstentions": 1,
+      "median_query_ms": 1.5929,
+      "details": [
+        {
+          "question": "What is needed for deck drawings?",
+          "role": "public",
+          "expected": [
+            "BLD-101"
+          ],
+          "retrieved": [
+            "BLD-101"
+          ],
+          "recall": 1.0,
+          "reciprocal_rank": 1.0,
+          "ndcg": 1.0,
+          "abstained": false
+        },
+        {
+          "question": "site plan drawings",
+          "role": "public",
+          "expected": [
+            "BLD-101"
+          ],
+          "retrieved": [
+            "BLD-101"
+          ],
+          "recall": 1.0,
+          "reciprocal_rank": 1.0,
+          "ndcg": 1.0,
+          "abstained": false
+        },
+        {
+          "question": "how much for a deck permit",
+          "role": "public",
+          "expected": [
+            "FEE-303"
+          ],
+          "retrieved": [
+            "FEE-303",
+            "BLD-101"
+          ],
+          "recall": 1.0,
+          "reciprocal_rank": 1.0,
+          "ndcg": 1.0,
+          "abstained": false
+        },
+        {
+          "question": "FEE-303",
+          "role": "public",
+          "expected": [
+            "FEE-303"
+          ],
+          "retrieved": [
+            "FEE-303"
+          ],
+          "recall": 1.0,
+          "reciprocal_rank": 1.0,
+          "ndcg": 1.0,
+          "abstained": false
+        },
+        {
+          "question": "fee 120",
+          "role": "public",
+          "expected": [
+            "FEE-303"
+          ],
+          "retrieved": [
+            "FEE-303"
+          ],
+          "recall": 1.0,
+          "reciprocal_rank": 1.0,
+          "ndcg": 1.0,
+          "abstained": false
+        },
+        {
+          "question": "setback review",
+          "role": "public",
+          "expected": [
+            "ZON-208"
+          ],
+          "retrieved": [
+            "ZON-208"
+          ],
+          "recall": 1.0,
+          "reciprocal_rank": 1.0,
+          "ndcg": 1.0,
+          "abstained": false
+        },
+        {
+          "question": "Can I check distance from the lot line?",
+          "role": "public",
+          "expected": [
+            "ZON-208"
+          ],
+          "retrieved": [],
+          "recall": 0.0,
+          "reciprocal_rank": 0.0,
+          "ndcg": 0.0,
+          "abstained": true
+        },
+        {
+          "question": "BLD-101 ZON-208",
+          "role": "public",
+          "expected": [
+            "BLD-101",
+            "ZON-208"
+          ],
+          "retrieved": [
+            "BLD-101",
+            "ZON-208"
+          ],
+          "recall": 1.0,
+          "reciprocal_rank": 1.0,
+          "ndcg": 1.0,
+          "abstained": false
+        },
+        {
+          "question": "deck",
+          "role": "public",
+          "expected": [
+            "BLD-101",
+            "FEE-303"
+          ],
+          "retrieved": [
+            "FEE-303",
+            "BLD-101"
+          ],
+          "recall": 1.0,
+          "reciprocal_rank": 1.0,
+          "ndcg": 1.0,
+          "abstained": false
+        },
+        {
+          "question": "INT-901",
+          "role": "public",
+          "expected": [],
+          "retrieved": [],
+          "recall": null,
+          "reciprocal_rank": null,
+          "ndcg": null,
+          "abstained": true
+        },
+        {
+          "question": "INT-901 FEE-303",
+          "role": "staff",
+          "expected": [
+            "FEE-303"
+          ],
+          "retrieved": [
+            "FEE-303"
+          ],
+          "recall": 1.0,
+          "reciprocal_rank": 1.0,
+          "ndcg": 1.0,
+          "abstained": false
+        },
+        {
+          "question": "INT-901",
+          "role": "admin",
+          "expected": [
+            "INT-901"
+          ],
+          "retrieved": [
+            "INT-901"
+          ],
+          "recall": 1.0,
+          "reciprocal_rank": 1.0,
+          "ndcg": 1.0,
+          "abstained": false
+        },
+        {
+          "question": "staff routing",
+          "role": "public",
+          "expected": [],
+          "retrieved": [],
+          "recall": null,
+          "reciprocal_rank": null,
+          "ndcg": null,
+          "abstained": true
+        },
+        {
+          "question": "deck routing",
+          "role": "staff",
+          "expected": [
+            "INT-404"
+          ],
+          "retrieved": [
+            "INT-404"
+          ],
+          "recall": 1.0,
+          "reciprocal_rank": 1.0,
+          "ndcg": 1.0,
+          "abstained": false
+        },
+        {
+          "question": "meteorite liability",
+          "role": "public",
+          "expected": [],
+          "retrieved": [],
+          "recall": null,
+          "reciprocal_rank": null,
+          "ndcg": null,
+          "abstained": true
+        },
+        {
+          "question": "what is the cancellation refund",
+          "role": "public",
+          "expected": [],
+          "retrieved": [],
+          "recall": null,
+          "reciprocal_rank": null,
+          "ndcg": null,
+          "abstained": true
+        }
+      ]
+    }
+  ]
+}
