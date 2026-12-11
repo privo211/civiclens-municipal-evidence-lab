@@ -25,6 +25,6 @@
 
 **ADR 3: No real municipal data in the repository.** Synthetic records let reviewers reproduce the behavior and test role boundaries without licensing or operational-data risks.
 
-## Attribution
+## Project scope
 
-AI-assisted implementation assembled with Carbon. All source snippets represent invented municipalities and procedures. The project demonstrates a portfolio prototype, not professional deployment, official affiliation, or prior experience with technologies that are not implemented here.
+All source snippets represent fictional municipalities and procedures. The project demonstrates a portfolio prototype, not professional deployment, official affiliation, or prior experience with technologies that are not implemented here.

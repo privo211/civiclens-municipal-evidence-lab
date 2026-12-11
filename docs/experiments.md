@@ -2,7 +2,7 @@
 
 These notes preserve the original development experiments. The current release entry points and results are described in the main README.
 
-This early baseline searches five fictional records using exact reference matching and SQLite full-text ranking. It emits evidence and hashes or abstains. Private AI-assisted portfolio work, not professional or municipal software. Contents are synthetic and are not real permit or fee guidance.
+This early baseline searches five fictional records using exact reference matching and SQLite full-text ranking. It emits evidence and hashes or abstains. These are portfolio experiments using fictional records, not real permit or fee guidance.
 
 Run `python3 -m unittest -v` or `python3 search.py "deck drawings"` on Python with SQLite FTS5. Run `python3 search.py INT-901` to observe default public abstention.
 

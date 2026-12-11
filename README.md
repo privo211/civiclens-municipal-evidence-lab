@@ -2,9 +2,9 @@
 
 CivicLens is a local-first retrieval and evidence demo for **fictional** municipal services. Instead of guessing when a resident asks for a fee, dimension, or deadline that isn't documented, it explains why it can't answer. When it does answer, the review interface shows the exact passage and its source hash.
 
-This is an independent, AI-assisted portfolio prototype, not a service of any government or employer. Every record and fee is synthetic. It uses no municipal, customer, personal, or confidential employer data. Do not rely on it for real advice.
+Independent portfolio demo. The sample records and fees are fictional. CivicLens is not affiliated with any government or employer and does not provide official advice.
 
-![CivicLens interface and saved evaluation](docs/civiclens-demo.png)
+[Open the live demo](https://civiclens-demo-phi.vercel.app/).
 
 ## Run from a clean checkout
 
@@ -58,7 +58,7 @@ On a compatible x86-64 Linux system, install `requirements-semantic.txt` into a 
 
 ## What this release intentionally leaves out
 
-No live County corpus, crawler, live municipal answers, hosting, production identity, or formal accessibility certification. The demo uses SQLite and local arrays rather than PostgreSQL/pgvector, and has no cross-encoder, hosted model, agent tool execution, PDF importer or MCP endpoint. See the [design and review notes](docs/design.md) for threat boundaries and a short interview/demo walkthrough.
+No live County corpus, crawler, live municipal answers, production identity, or formal accessibility certification. The demo uses SQLite and local arrays rather than PostgreSQL/pgvector, and has no cross-encoder, hosted model, agent tool execution, PDF importer or MCP endpoint. See the [design and review notes](docs/design.md) for threat boundaries and a short interview/demo walkthrough.
 
 ## Vercel deployment
 
