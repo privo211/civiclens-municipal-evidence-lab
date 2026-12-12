@@ -4,7 +4,13 @@ CivicLens is a local-first retrieval and evidence demo for **fictional** municip
 
 Independent portfolio demo. The sample records and fees are fictional. CivicLens is not affiliated with any government or employer and does not provide official advice.
 
-[Open the live demo](https://civiclens-demo-phi.vercel.app/).
+[Open the live demo](https://civiclens-demo-phi.vercel.app/) or jump to the [evidence workbench](https://civiclens-demo-phi.vercel.app/#evidence-workbench).
+
+## What to try
+
+1. **Ask CivicLens:** use the three example questions to see a cited passage, an exact fee lookup, or abstention when the source does not answer the question. Open the retrieval inspector to see the search and decision steps.
+2. **Evidence workbench:** compare an archived form, a current conflict, a missing governing schedule, and a future version. Each scenario runs the same server-side fee policy as the question UI. See which rows the policy included, excluded, or flagged for a human reviewer. These guided scenarios are separate from the regression report.
+3. **Evaluation:** compare saved keyword, vector, and hybrid retrieval scores, then read the fixture scope and limitations. The hosted question UI still returns evidence rather than generated answers.
 
 ## Run from a clean checkout
 
@@ -62,4 +68,4 @@ No live County corpus, crawler, live municipal answers, production identity, or 
 
 ## Vercel deployment
 
-Import this repository into a Vercel Hobby project from its root, select **Other** as the framework if prompted, and use **main** as the production branch. The checked-in configuration serves `web/` and the two Python functions under `api/`. No secrets, paid integrations, or external runtime dependencies are required. The hosted configuration uses only the public synthetic manifest, not the offline staff/admin simulation or local embedding model. Its dashboard is a copy of the recorded offline evaluation.
+Import this repository into a Vercel Hobby project from its root, select **Other** as the framework if prompted, and use **main** as the production branch. The checked-in configuration serves `web/` and the Python functions under `api/`. No secrets, paid integrations, or external runtime dependencies are required. The hosted configuration uses only the public synthetic manifest, not the offline staff/admin simulation or local embedding model. Its dashboard is a copy of the recorded offline evaluation.

@@ -72,3 +72,49 @@ for (const button of document.querySelectorAll(".example")) {
     panel.textContent = "Saved evaluation unavailable.";
   }
 })();
+
+(async () => {
+  const selector = document.querySelector("#review-scenario");
+  const status = document.querySelector("#review-status");
+  const content = document.querySelector("#review-content");
+  const money = cents => new Intl.NumberFormat("en-CA", {style: "currency", currency: "CAD"}).format(cents / 100);
+  const names = {schedule: "Approved fee schedule", "linked-form": "Linked application form", "archived-form": "Archived application form"};
+  try {
+    const response = await fetch("/api/review");
+    if (!response.ok) throw new Error("Review cases unavailable.");
+    const {cases} = await response.json();
+    selector.replaceChildren();
+    for (const item of cases) add("option", item.title, selector).value = item.id;
+    function render() {
+      const item = cases.find(c => c.id === selector.value);
+      if (!item) return;
+      content.replaceChildren();
+      status.textContent = item.status === "evidence" ? "Supported: " + money(item.cents) : "Abstained: needs human review";
+      status.className = item.status === "evidence" ? "review-verdict supported" : "review-verdict abstained";
+      add("p", `Question: What is the zoning verification letter fee for ${item.year}?`, content).className = "review-question";
+      add("p", item.brief + " " + item.reason, content);
+      const cards = add("ul", "", content);
+      cards.className = "source-cards";
+      for (const source of item.sources) {
+        const card = add("li", "", cards);
+        const heading = add("div", "", card);
+        heading.className = "source-header";
+        add("strong", names[source.kind], heading);
+        add("span", source.state, heading).className = "source-state";
+        add("p", `${money(source.cents)} · Effective year ${source.year} · ${source.locator}`, card);
+        add("p", source.detail, card);
+        const detail = add("details", "", card);
+        add("summary", "Fixture reference", detail);
+        add("code", source.url, detail);
+      }
+      const trace = add("details", "", content);
+      add("summary", "Inspect the server response", trace);
+      add("pre", JSON.stringify(item, null, 2), trace);
+    }
+    selector.addEventListener("change", render);
+    selector.disabled = false;
+    render();
+  } catch {
+    status.textContent = "Evidence scenarios are unavailable. You can still try the question examples above.";
+  }
+})();

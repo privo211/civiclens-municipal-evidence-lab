@@ -15,6 +15,7 @@
 <p class="eyebrow">LOCAL RETRIEVAL WORKBENCH</p>
 <h1 id="headline">Answers you can trace.</h1>
 <p>Ask about fictional municipal procedures. Inspect the search, the reviewed source, and why CivicLens answers or abstains.</p>
+<nav aria-label="Demo sections" class="section-nav"><a href="#ask-title">Ask a question</a><a href="#evidence-workbench">Compare sources</a><a href="#benchmark-title">See evaluation</a></nav>
 </section>
 <div class="grid">
 <section class="panel" aria-labelledby="ask-title">
@@ -38,6 +39,15 @@
 <details id="inspector"><summary>Retrieval inspector</summary><pre id="trace">No query yet.</pre></details>
 </section>
 </div>
+<section id="evidence-workbench" class="panel review-panel" aria-labelledby="review-title">
+<p class="eyebrow">GUIDED CASES · FICTIONAL RECORDS</p>
+<h2 id="review-title">Evidence workbench</h2>
+<p>Four versions of the same question. See when a fee can be cited and when a person needs to review the evidence.</p>
+<label for="review-scenario">Choose a scenario</label>
+<select id="review-scenario" disabled><option>Loading examples…</option></select>
+<p id="review-status" role="status" aria-live="polite"></p>
+<div id="review-content"></div>
+</section>
 <section class="panel benchmark" aria-labelledby="benchmark-title"><h2 id="benchmark-title">Measured on sample cases</h2><div id="benchmark"><p>Loading the saved release evaluation.</p></div></section>
 <footer>Independent portfolio demo using fictional records. No municipal affiliation or official advice.</footer>
 </main>

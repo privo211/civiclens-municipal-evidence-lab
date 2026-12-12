@@ -41,6 +41,16 @@ class HTTPTests(unittest.TestCase):
             self.assertEqual(body["total"], 49)
             self.assertNotIn("cases", body)
 
+    def test_review_endpoint_and_interface(self):
+        with urlopen(self.url, timeout=3) as response:
+            self.assertIn(b'Evidence workbench', response.read())
+        with urlopen(self.url + '/api/review', timeout=3) as response:
+            cases = {c['id']: c for c in json.load(response)['cases']}
+        self.assertEqual(len(cases), 4)
+        self.assertEqual(cases['conflict']['status'], 'abstain')
+        self.assertIsNone(cases['missing']['cents'])
+        self.assertEqual(cases['future']['cents'], 15700)
+
     def test_positive_path_returns_citation(self):
         r = self.ask({"question": "What paperwork should I submit for a deck?"})
         self.assertEqual(r["status"], "evidence")

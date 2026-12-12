@@ -6,6 +6,7 @@ from http.server import BaseHTTPRequestHandler, HTTPServer
 from pathlib import Path
 
 from civic import Lab
+from review_cases import review_cases
 
 ROOT = Path(__file__).resolve().parent
 STATIC = {"/": ("index.html", "text/html; charset=utf-8"),
@@ -39,6 +40,8 @@ def handler_for(lab):
             elif self.path == "/api/evaluation":
                 report = json.loads((ROOT / "release-evaluation.json").read_text())
                 self.data(200, {k: v for k, v in report.items() if k != "cases"})
+            elif self.path == "/api/review":
+                self.data(200, review_cases())
             elif self.path == "/health":
                 self.data(200, {"status": "ok", "audience": "public"})
             else:
